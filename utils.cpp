@@ -26,7 +26,7 @@
 #include <QSettings>
 
 QString getLabel(QString labelcode) {
-  qDebug("ENTER utils/getLabel " + labelcode);
+  qDebug() << "ENTER utils/getLabel " << labelcode;
 
   QSettings settings;
   settings.setIniCodec("UTF-8");
