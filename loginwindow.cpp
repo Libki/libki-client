@@ -166,6 +166,7 @@ void LoginWindow::getSettings() {
 // Hide username field
   if (
     settings.value("node/no_username").toString().toInt()
+    || settings.value("session/EnableClientUsernamelessMode").toString().toInt()
   ) {
     qDebug("Hide username");
     usernameLabel->hide();
