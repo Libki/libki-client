@@ -26,14 +26,14 @@
 #include <QSettings>
 
 QString getLabel(QString labelcode) {
-  qDebug("ENTER utils/getLabel");
+  qDebug() << "ENTER utils/getLabel " << labelcode;
 
   QSettings settings;
   settings.setIniCodec("UTF-8");
 
   QString locale = QLocale::system().name();
   QString label = QString();
-
+  qDebug() << ("labels/" + labelcode);
   if (!settings.value("labels-" + locale + "/" + labelcode)
            .toString()
            .isEmpty()) {

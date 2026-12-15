@@ -111,6 +111,7 @@ void LoginWindow::getSettings() {
 
   label = getLabel("loginGuestButton");
   if (!label.isEmpty()) {
+    qDebug() << "Set guest button label text: " << label;
     loginGuestButton->setText(label);
   }
 
@@ -165,7 +166,9 @@ void LoginWindow::getSettings() {
 // Hide username field
   if (
     settings.value("node/no_username").toString().toInt()
+    || settings.value("session/EnableClientUsernamelessMode").toString().toInt()
   ) {
+    qDebug("Hide username");
     usernameLabel->hide();
     usernameField->hide();
   }
