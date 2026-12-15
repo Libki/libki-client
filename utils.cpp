@@ -33,7 +33,7 @@ QString getLabel(QString labelcode) {
 
   QString locale = QLocale::system().name();
   QString label = QString();
-
+  qDebug() << ("labels/" + labelcode).toString();
   if (!settings.value("labels-" + locale + "/" + labelcode)
            .toString()
            .isEmpty()) {
