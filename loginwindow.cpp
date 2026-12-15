@@ -171,7 +171,6 @@ void LoginWindow::getSettings() {
     qDebug("Hide username");
     usernameLabel->hide();
     usernameField->hide();
-    qDebug() << "Username is visible: " << usernameField.isVisible();
   }
 
 // Hide login button
